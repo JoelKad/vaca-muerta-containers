@@ -1,0 +1,39 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 24px;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(6px);
+  color: white;
+}
+
+.logo {
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+}
+
+.links span {
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.85;
+  transition: 0.2s;
+  padding: 6px 8px;
+}
+
+.links span:hover {
+  opacity: 1;
+}
